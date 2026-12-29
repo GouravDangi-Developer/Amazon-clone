@@ -6,7 +6,7 @@
 }
 
 .navbar{
-    height: 60px;
+    height: 60px; 
     background-color: #0f1111;
     color: white;
     display: flex ;
@@ -44,6 +44,11 @@
     /* margin-top:5px */
 }
 
+
+.nav-search:hover{
+    border: border-box;
+    border: 2px solid orange;
+}
 .nav-search{
     display: flex;
     justify-content: space-evenly;
@@ -78,3 +83,17 @@
     border-top-right-radius:5px ;
     border-bottom-right-radius:5px ;
 }
+
+span{
+    font-size: 0.7rem;
+    margin-left: 20px;
+}
+
+.nav-second{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.nav-card i {
+    font-size: 25px;
+};
