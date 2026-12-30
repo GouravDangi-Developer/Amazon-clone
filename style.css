@@ -98,4 +98,7 @@ span{
     font-size: 25px;
 };
 
-
+.Panel{
+    height: 40px;
+    background-color: #222f3d;
+}
